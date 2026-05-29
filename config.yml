@@ -1,0 +1,24 @@
+# Parámetros de la API (editar aquí sin tocar el código)
+
+modelo:
+  ruta: models/hand_landmarker.task
+
+deteccion:
+  num_manos: 2
+  confianza_minima: 0.5
+  min_tracking_confidence: 0.5
+
+video:
+  # true = genera video con articulaciones dibujadas en output/
+  guardar_video_anotado: true
+  guardar_json: true
+  frame_stride: 1
+  max_frames: null
+  codec: mp4v
+  dibujar_conexiones: true
+  dibujar_puntos: true
+  grosor_linea: 2
+  radio_punto: 3
+
+salida:
+  directorio: output
